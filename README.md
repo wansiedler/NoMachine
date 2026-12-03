@@ -39,3 +39,7 @@ Link 2: **[NoMachine Features](https://www.nomachine.com/nomachine-features).**
 ---
 
 ![](https://2.bp.blogspot.com/-Yw3fFs4P6qY/W0XGyFfXNbI/AAAAAAAAAeQ/Cx2jjWfqDjU2ckvKdr6wsXEFzPYFPLu_gCLcBGAs/s1600/NoMachine_destroy.PNG)
+
+## Origin
+
+This playbook was written by Stalin Stepin ([stalinstepin](https://github.com/stalinstepin)) in July 2018 and is re-hosted here for reference. The upstream carried no open-source license, so no license is granted by this repository; all rights remain with the original author.
